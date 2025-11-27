@@ -1,16 +1,96 @@
-## Hi there 👋
+```
+                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                    ░                                       ░
+                    ░   while (coffee) { code(); tinker(); }░
+                    ░                                       ░
+                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+```
 
-<!--
-**this-bytes/this-bytes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+### `> whoami`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```yaml
+name: this-bytes
+type: tinkerer
+fuel: ☕ dark roast, no sugar
+mode: quiet | focused | deep-work
+status: probably automating something unnecessary
+```
+
+<br>
+
+---
+
+<br>
+
+<details>
+<summary><b>⚙️ what drives me</b></summary>
+
+<br>
+
+```
+┌──────────────────────────────────────────────────────┐
+│                                                      │
+│   ☕  coffee      — the darker, the better           │
+│   🚗  cars        — the analog, the mechanical       │
+│   🔧  tinkering   — if it works, break it to learn   │
+│   🤖  automation  — if I do it twice, I script it    │
+│                                                      │
+└──────────────────────────────────────────────────────┘
+```
+
+</details>
+
+<details>
+<summary><b>🌑 philosophy</b></summary>
+
+<br>
+
+```
+  "I don't talk much, but my code speaks volumes."
+
+  "Dark mode isn't a preference—it's a lifestyle."
+
+  "The best solutions are the ones no one notices."
+```
+
+</details>
+
+<details>
+<summary><b>🛠️ current obsessions</b></summary>
+
+<br>
+
+- automating workflows I'll only use once
+- debugging at 2am with cold coffee
+- finding the perfect mechanical keyboard sound
+- overengineering personal projects
+
+</details>
+
+<br>
+
+---
+
+<br>
+
+<p align="center">
+<sub><i>less noise · more signal</i></sub>
+</p>
+
+<br>
+
+```
+                           ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+                         ▐░░░░░░░░░░░░░░░░▌
+                         ▐░░░░░░░░░░░░░░░░▌
+                          ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+                             c(_)  ☕
+```
+
+<br>
+
+<p align="center">
+<code>EOF</code>
+</p>
